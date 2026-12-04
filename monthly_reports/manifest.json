@@ -1,42 +1,17 @@
 {
-  "generated_at_utc": "2026-11-13T10:01:11Z",
+  "generated_at_utc": "2026-12-04T19:38:40Z",
   "monthly": {
-    "2025": {
-      "October-2025": {
-        "label": "October 2025",
-        "sort": 202510,
-        "files": [
-          "Company_Summary_Oct_2025.pdf",
-          "Team_Alpha_Oct_2025.pdf",
-          "Team_D_Oct_2025.pdf",
-          "Team_Delta_Oct_2025.pdf",
-          "Team_Kairoz_Oct_2025.pdf"
-        ]
-      },
-      "November-2025": {
-        "label": "November 2025",
-        "sort": 202511,
-        "files": [
-          "Company_Summary_Nov_2025.pdf",
-          "Team_Alpha_Nov_2025.pdf",
-          "Team_D_Nov_2025.pdf",
-          "Team_Delta_Nov_2025.pdf",
-          "Team_Kairoz_Nov_2025.pdf"
-        ]
-      },
-      "December-2025": {
-        "label": "December 2025",
-        "sort": 202512,
-        "files": [
-          "Company_Summary_Dec_2025.pdf",
-          "Team_Alpha_Dec_2025.pdf",
-          "Team_D_Dec_2025.pdf",
-          "Team_Delta_Dec_2025.pdf",
-          "Team_Kairoz_Dec_2025.pdf"
-        ]
-      }
-    },
     "2026": {
+      "November-2026": {
+        "label": "November 2026",
+        "sort": 202611,
+        "files": [
+          "Company_Summary_Nov_2026.pdf",
+          "Team_Alpha_Nov_2026.pdf",
+          "Team_Delta_Nov_2026.pdf",
+          "Team_Kairoz_Nov_2026.pdf"
+        ]
+      },
       "June-2026": {
         "label": "June 2026",
         "sort": 202606,
@@ -45,48 +20,6 @@
           "Team_Alpha_Jun_2026.pdf",
           "Team_Delta_Jun_2026.pdf",
           "Team_Kairoz_Jun_2026.pdf"
-        ]
-      },
-      "May-2026": {
-        "label": "May 2026",
-        "sort": 202605,
-        "files": [
-          "Company_Summary_May_2026.pdf",
-          "Team_Alpha_May_2026.pdf",
-          "Team_Delta_May_2026.pdf",
-          "Team_Kairoz_May_2026.pdf"
-        ]
-      },
-      "February-2026": {
-        "label": "February 2026",
-        "sort": 202602,
-        "files": [
-          "Company_Summary_Feb_2026.pdf",
-          "Team_Alpha_Feb_2026.pdf",
-          "Team_D_Feb_2026.pdf",
-          "Team_Delta_Feb_2026.pdf",
-          "Team_Kairoz_Feb_2026.pdf"
-        ]
-      },
-      "October-2026": {
-        "label": "October 2026",
-        "sort": 202610,
-        "files": [
-          "Company_Summary_Oct_2026.pdf",
-          "Team_Alpha_Oct_2026.pdf",
-          "Team_Delta_Oct_2026.pdf",
-          "Team_Kairoz_Oct_2026.pdf"
-        ]
-      },
-      "March-2026": {
-        "label": "March 2026",
-        "sort": 202603,
-        "files": [
-          "Company_Summary_Mar_2026.pdf",
-          "Team_Alpha_Mar_2026.pdf",
-          "Team_D_Mar_2026.pdf",
-          "Team_Delta_Mar_2026.pdf",
-          "Team_Kairoz_Mar_2026.pdf"
         ]
       },
       "April-2026": {
@@ -100,14 +33,15 @@
           "Team_Kairoz_Apr_2026.pdf"
         ]
       },
-      "September-2026": {
-        "label": "September 2026",
-        "sort": 202609,
+      "March-2026": {
+        "label": "March 2026",
+        "sort": 202603,
         "files": [
-          "Company_Summary_Sep_2026.pdf",
-          "Team_Alpha_Sep_2026.pdf",
-          "Team_Delta_Sep_2026.pdf",
-          "Team_Kairoz_Sep_2026.pdf"
+          "Company_Summary_Mar_2026.pdf",
+          "Team_Alpha_Mar_2026.pdf",
+          "Team_D_Mar_2026.pdf",
+          "Team_Delta_Mar_2026.pdf",
+          "Team_Kairoz_Mar_2026.pdf"
         ]
       },
       "August-2026": {
@@ -118,6 +52,16 @@
           "Team_Alpha_Aug_2026.pdf",
           "Team_Delta_Aug_2026.pdf",
           "Team_Kairoz_Aug_2026.pdf"
+        ]
+      },
+      "September-2026": {
+        "label": "September 2026",
+        "sort": 202609,
+        "files": [
+          "Company_Summary_Sep_2026.pdf",
+          "Team_Alpha_Sep_2026.pdf",
+          "Team_Delta_Sep_2026.pdf",
+          "Team_Kairoz_Sep_2026.pdf"
         ]
       },
       "January-2026": {
@@ -140,21 +84,77 @@
           "Team_Delta_Jul_2026.pdf",
           "Team_Kairoz_Jul_2026.pdf"
         ]
+      },
+      "October-2026": {
+        "label": "October 2026",
+        "sort": 202610,
+        "files": [
+          "Company_Summary_Oct_2026.pdf",
+          "Team_Alpha_Oct_2026.pdf",
+          "Team_Delta_Oct_2026.pdf",
+          "Team_Kairoz_Oct_2026.pdf"
+        ]
+      },
+      "February-2026": {
+        "label": "February 2026",
+        "sort": 202602,
+        "files": [
+          "Company_Summary_Feb_2026.pdf",
+          "Team_Alpha_Feb_2026.pdf",
+          "Team_D_Feb_2026.pdf",
+          "Team_Delta_Feb_2026.pdf",
+          "Team_Kairoz_Feb_2026.pdf"
+        ]
+      },
+      "May-2026": {
+        "label": "May 2026",
+        "sort": 202605,
+        "files": [
+          "Company_Summary_May_2026.pdf",
+          "Team_Alpha_May_2026.pdf",
+          "Team_Delta_May_2026.pdf",
+          "Team_Kairoz_May_2026.pdf"
+        ]
+      }
+    },
+    "2025": {
+      "October-2025": {
+        "label": "October 2025",
+        "sort": 202510,
+        "files": [
+          "Company_Summary_Oct_2025.pdf",
+          "Team_Alpha_Oct_2025.pdf",
+          "Team_D_Oct_2025.pdf",
+          "Team_Delta_Oct_2025.pdf",
+          "Team_Kairoz_Oct_2025.pdf"
+        ]
+      },
+      "December-2025": {
+        "label": "December 2025",
+        "sort": 202512,
+        "files": [
+          "Company_Summary_Dec_2025.pdf",
+          "Team_Alpha_Dec_2025.pdf",
+          "Team_D_Dec_2025.pdf",
+          "Team_Delta_Dec_2025.pdf",
+          "Team_Kairoz_Dec_2025.pdf"
+        ]
+      },
+      "November-2025": {
+        "label": "November 2025",
+        "sort": 202511,
+        "files": [
+          "Company_Summary_Nov_2025.pdf",
+          "Team_Alpha_Nov_2025.pdf",
+          "Team_D_Nov_2025.pdf",
+          "Team_Delta_Nov_2025.pdf",
+          "Team_Kairoz_Nov_2025.pdf"
+        ]
       }
     }
   },
   "quarterly": {
     "2026": {
-      "Q3-2026": {
-        "label": "Q3 2026",
-        "sort": 20263,
-        "files": [
-          "Company_Summary_Q3_2026.pdf",
-          "Team_Alpha_Q3_2026.pdf",
-          "Team_Delta_Q3_2026.pdf",
-          "Team_Kairoz_Q3_2026.pdf"
-        ]
-      },
       "Q2-2026": {
         "label": "Q2 2026",
         "sort": 20262,
@@ -163,6 +163,16 @@
           "Team_Alpha_Q2_2026.pdf",
           "Team_Delta_Q2_2026.pdf",
           "Team_Kairoz_Q2_2026.pdf"
+        ]
+      },
+      "Q3-2026": {
+        "label": "Q3 2026",
+        "sort": 20263,
+        "files": [
+          "Company_Summary_Q3_2026.pdf",
+          "Team_Alpha_Q3_2026.pdf",
+          "Team_Delta_Q3_2026.pdf",
+          "Team_Kairoz_Q3_2026.pdf"
         ]
       },
       "Q1-2026": {
